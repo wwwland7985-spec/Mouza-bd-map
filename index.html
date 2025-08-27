@@ -1,32 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My E-Commerce Site</title>
+    <title>ডাইনামিক ই-কমার্স প্রোটোটাইপ</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My E-Commerce Shop</h1>
-        <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
-    </header>
+    <h1>আমার ই-কমার্স সাইট</h1>
 
-    <main>
-        <h2>Products</h2>
-        <div class="product-list">
-            <div class="product">
-                <h3>Product 1</h3>
-                <p>Price: $10</p>
-                <button class="add-to-cart">Add to Cart</button>
-            </div>
-            <div class="product">
-                <h3>Product 2</h3>
-                <p>Price: $15</p>
-                <button class="add-to-cart">Add to Cart</button>
-            </div>
-        </div>
-    </main>
+    <div class="filters">
+        <select id="division">
+            <option value="">বিভাগ নির্বাচন করুন</option>
+            <option value="dhaka">ঢাকা</option>
+            <option value="chattogram">চট্টগ্রাম</option>
+        </select>
+
+        <select id="district">
+            <option value="">জেলা নির্বাচন করুন</option>
+        </select>
+
+        <select id="upazila">
+            <option value="">উপজেলা নির্বাচন করুন</option>
+        </select>
+    </div>
+
+    <div class="products" id="product-list">
+        <!-- প্রোডাক্ট এখানে দেখাবে -->
+    </div>
+
+    <h2>কার্ট</h2>
+    <div id="cart">
+        <ul id="cart-items"></ul>
+    </div>
 
     <script src="script.js"></script>
 </body>

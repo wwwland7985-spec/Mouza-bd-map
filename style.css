@@ -1,40 +1,35 @@
 body {
     font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #f9f9f9;
-}
-
-header {
-    background: #333;
-    color: white;
-    padding: 10px;
-    text-align: center;
-}
-
-.product-list {
-    display: flex;
-    justify-content: center;
     margin: 20px;
 }
 
-.product {
-    background: white;
-    border: 1px solid #ddd;
+h1, h2 {
+    text-align: center;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.product-card {
+    border: 1px solid #ccc;
     padding: 10px;
-    margin: 10px;
     width: 150px;
     text-align: center;
 }
 
 button {
-    background: #28a745;
-    color: white;
-    border: none;
     padding: 5px 10px;
+    margin-top: 5px;
     cursor: pointer;
-}
-
-button:hover {
-    background: #218838;
 }
